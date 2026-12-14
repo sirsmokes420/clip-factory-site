@@ -10,22 +10,37 @@
 <main>
 <nav><a href="./">Home</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></nav>
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: 16 November 2026</p>
+<p class="updated">Last updated: 14 December 2026</p>
 
 <h2>Whose data</h2>
-<p>Clip Factory Uploader is used only by me, with TikTok accounts I own. It collects no data from anyone else.</p>
+<p>Clip Factory Uploader is used only by me, with accounts and channels I own. It does not collect data about anyone else, and nobody else can sign in to it.</p>
 
-<h2>What it stores</h2>
-<p>When I authorise one of my TikTok accounts, TikTok returns login tokens (an access token, a refresh token and the account's ID). These are stored only on my own computer, in its encrypted system keychain. They are not stored on any server or on this website.</p>
+<h2>YouTube</h2>
+<p>Clip Factory Uploader uses <strong>YouTube API Services</strong>. When I sign in one of my YouTube channels, it asks Google for two permissions: to upload videos, and to view my YouTube account.</p>
+<ul>
+<li>It reads: the channel's name, handle and ID; the channel's recent uploads (so the same video is not uploaded twice); and, for videos it uploaded, their processing and privacy status and their view, like and comment counts.</li>
+<li>It sends to YouTube: the video, its title and description, and its settings (visibility, publish time, made-for-kids, altered-content and paid-promotion declarations).</li>
+<li>It stores on my computer: the sign-in tokens (in the system keychain), the channel's name and ID, and a record of each upload (video ID, link, title, times and counts).</li>
+</ul>
+<p>YouTube's terms are at <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google handles data as described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Access can be revoked at any time on the <a href="https://myaccount.google.com/permissions">Google account permissions page</a>.</p>
+<p>The tool's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
 
-<h2>What it sends</h2>
-<p>It sends the videos I choose to upload, and the tokens needed to upload them, directly to TikTok. Nothing else is sent anywhere.</p>
+<h2>TikTok</h2>
+<p>When I authorise one of my TikTok accounts, TikTok returns login tokens and the account's ID. The tool uploads the videos I choose as drafts, reads the account's basic profile, and reads my own recent posts and their view counts. Access can be revoked in the TikTok app (Settings and privacy, then Security, then Apps and services permissions).</p>
 
-<h2>Sharing</h2>
-<p>Nothing is shared, sold or given to anyone. This website has no analytics, cookies, forms or tracking.</p>
+<h2>Instagram (planned)</h2>
+<p>Publishing to my own Instagram accounts through Meta's official API is planned but not yet active. It will store sign-in tokens on my computer in the same way, and send only the video, its caption and its publishing settings. This page will be updated before it is switched on. Instagram handles data as described in the <a href="https://privacycenter.instagram.com/policy">Instagram Privacy Policy</a>.</p>
 
-<h2>Removing access</h2>
-<p>I can revoke the tool's access at any time from the TikTok app (Settings and privacy → Security → Apps and services permissions) and delete the stored tokens from my computer.</p>
+<h2>Where data goes</h2>
+<p>Sign-in tokens are stored only in the encrypted keychain of my own computer, never on a server or on this website. No data is sold, used for advertising, or given to other people.</p>
+<p>To run my own workflow, some information about my own posts leaves my computer: links, titles and view counts appear in notifications sent to my own phone through the ntfy.sh service; where a clipping campaign I have joined pays for a post, I submit that post's public link to the campaign platform; and TikTok view counts may be analysed with an AI service to improve future videos.</p>
+<p>This website has no analytics, cookies, forms or tracking.</p>
+
+<h2>Keeping and deleting</h2>
+<p>Records stay on my computer until I delete them. When I remove an account from the tool or revoke its access, I delete its stored sign-in tokens.</p>
+
+<h2>Questions</h2>
+<p>Questions about this policy can be raised as an issue on <a href="https://github.com/sirsmokes420/clip-factory-site/issues">this site's GitHub page</a>.</p>
 </main>
 </body>
 </html>
